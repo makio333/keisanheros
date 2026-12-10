@@ -95,7 +95,7 @@ export function renderKanjiStagePrint(problems,variant,title,name,printId,option
    const wordChars=[...p.text],isKanjiChar=char=>/[\p{Script=Han}々]/u.test(char),kanjiCount=wordChars.filter(isKanjiChar).length,lastKanjiIndex=wordChars.reduce((last,char,index)=>isKanjiChar(char)?index:last,-1);
    let suffixEnd=lastKanjiIndex+1;while(suffixEnd<wordChars.length&&/[ぁ-ゖァ-ヺー]/u.test(wordChars[suffixEnd]))suffixEnd++;
    const okurigana=/[\p{Script=Han}々][ぁ-ゖァ-ヺー]/u.test(p.text);
-   const roomy=list.length<=16,writingCellMm=Math.min(16,(roomy?66:44)/Math.max(1,kanjiCount));
+   const roomy=list.length<=16,writingCellMm=16;
    const writingSpanMm=wordChars.reduce((sum,char)=>sum+(isKanjiChar(char)?writingCellMm:4.5),0);
    const readingSpaceMm=roomy?Math.max(24,Math.min(35,[...p.answer].length*5.5)):Math.max(18,Math.min(28,[...p.answer].length*4.5));
    const solution=text=>`<span class="sp-source-answer wpp2-source-answer">${esc(text)}</span>`;
