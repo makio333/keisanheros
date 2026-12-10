@@ -53,7 +53,7 @@ const css=japanesePrintHeaderCss+`
 .sp-landscape{page:sp-landscape;width:297mm;height:209mm;padding:10mm 12mm;display:flex;flex-direction:row-reverse;gap:5mm}
 .sp-landscape header{writing-mode:vertical-rl;text-orientation:upright;flex:0 0 47mm;height:179mm;border-left:.25mm solid #777;padding-left:3mm}.sp-landscape h1{font-size:15pt;margin:0 0 0 3mm}.sp-landscape header p{margin:0 0 0 2mm;font-size:9pt;white-space:nowrap}.sp-name-line{display:inline-block;width:4mm;height:65mm;border-left:.25mm solid #555;vertical-align:middle;margin-top:3mm}.sp-date-line{height:40mm}
 .sp-landscape .sp-rewards{border:0;padding:0;margin:0;font-size:7pt}.sp-landscape .sp-reward-caption{display:block;margin-left:2mm}.sp-landscape .print-reward-icons{display:flex!important;flex-direction:row;flex-wrap:wrap!important;gap:2mm!important;height:172mm;align-content:flex-start}.sp-landscape .print-reward-icon-entry{flex-direction:row;white-space:nowrap}.sp-reward-summary-group{display:block;margin:0 0 2mm}.sp-reward-summary-title{display:block;font:bold 7pt/1.3 sans-serif;margin:0 0 1mm}.sp-landscape .sp-reward-summary .print-reward-icons{height:auto!important;gap:1mm 2mm!important}
-.sp-kanji-grid{flex:1;min-width:0;padding-bottom:12mm;display:grid;grid-template-rows:repeat(2,max-content);align-content:space-between;gap:0}.sp-kanji-band{display:grid;grid-template-columns:repeat(var(--columns),minmax(0,1fr));direction:rtl;min-height:min-content;gap:.5mm}.sp-kanji-band+.sp-kanji-band{border-top:.25mm solid #888;padding-top:.5mm}.sp-kanji-question{direction:ltr;display:flex;flex-direction:row-reverse;gap:1mm;min-width:0;min-height:min-content;padding:0 .5mm;border:0}
+.sp-kanji-grid{flex:1;min-width:0;padding-bottom:12mm;display:grid;grid-template-rows:repeat(2,max-content);align-content:space-between;gap:0}.sp-kanji-band{display:grid;grid-template-columns:repeat(var(--columns),minmax(0,1fr));direction:rtl;min-height:min-content;gap:.5mm}.sp-kanji-band+.sp-kanji-band{border-top:.25mm solid #888;padding-top:3mm}.sp-kanji-question{direction:ltr;display:flex;flex-direction:row-reverse;gap:1mm;min-width:0;min-height:min-content;padding:0 .5mm;border:0}
 .sp-kanji-prompt{writing-mode:vertical-rl;text-orientation:upright;font-size:11pt;line-height:1.5;white-space:nowrap;margin:0}.sp-kanji-prompt u{text-underline-offset:1mm;font-weight:bold}.sp-kanji-answer{writing-mode:vertical-rl;text-orientation:upright;min-width:var(--reading-width,8mm);font-size:11pt;display:flex;flex-direction:row;align-items:center;gap:0}.sp-reading-target{position:relative;display:inline;vertical-align:baseline;margin:0}.sp-reading-target>u{white-space:nowrap}.sp-reading-target>.sp-kanji-answer{position:absolute;top:50%;transform:translateY(-50%);right:calc(-2mm - var(--reading-width,7mm));padding:0;min-width:var(--reading-width,7mm);width:var(--reading-width,7mm)}
 .sp-reading-parentheses{display:flex;flex-direction:row;align-items:center;writing-mode:vertical-rl;text-orientation:upright;font-size:18pt;line-height:1}.sp-reading-space{display:block;width:var(--reading-width,7mm);height:var(--reading-space,32mm)}.sp-kanji-cell{display:block;width:var(--cell,7mm);height:var(--cell,7mm);border:.25mm solid #555;flex:none}.sp-kanji-cell+.sp-kanji-cell{border-top:0}.sp-landscape footer{left:12mm}
 .sp-writing-target{display:inline-block;position:relative;vertical-align:middle;width:var(--writing-field-width,12mm);margin:1mm 2mm 1mm 0;line-height:1;break-inside:avoid}
@@ -65,7 +65,7 @@ const css=japanesePrintHeaderCss+`
 function header({title,name='',printId='',grade,mode,rewardsHtml,landscape=false,caption='',adventureStage=false}){
  const date=new Intl.DateTimeFormat('ja-JP',{timeZone:'Asia/Tokyo',year:'numeric',month:'long',day:'numeric'}).format(new Date());
  const defaultCaption=adventureStage?'冒険ステージ報酬':'1問正解につきメダル1枚';
- const meta=landscape?`<p>${esc(grade)}年 国語</p><p>なまえ<span class="sp-name-line" data-no-print-furigana>${esc(name)}</span></p><p>日付<span class="sp-name-line sp-date-line" data-no-print-furigana>${esc(date)}</span></p>`:`<p>${grade}年 算数　なまえ：<span data-no-print-furigana>${esc(name)}</span>＿＿＿＿＿＿　日付：<span data-no-print-furigana>${esc(date)}</span></p>`;
+ const meta=landscape?`<p>${esc(grade)}年 国語</p><p>プリント番号：${esc(printId)}</p><p>なまえ<span class="sp-name-line" data-no-print-furigana>${esc(name)}</span></p><p>日付<span class="sp-name-line sp-date-line" data-no-print-furigana>${esc(date)}</span></p>`:`<p>${grade}年 算数　なまえ：<span data-no-print-furigana>${esc(name)}</span>＿＿＿＿＿＿　日付：<span data-no-print-furigana>${esc(date)}</span></p>`;
  const reward=rewardsHtml?`<div class="sp-rewards"><span class="sp-reward-caption">${esc(caption||defaultCaption)}</span>${rewardsHtml}</div>`:'';
  if(landscape)return japanesePrintHeader(esc(title)+(mode==='teacher'?'【解答】':''),meta,reward);
  return `<header><h1>${esc(title)}${mode==='teacher'?'【解答】':''}</h1>${meta}${rewardsHtml?`<div class="sp-rewards"><span class="sp-reward-caption">${esc(caption||defaultCaption)}</span>${rewardsHtml}</div>`:''}</header>`;
@@ -81,14 +81,17 @@ function renderKanjiRewardSummary(entries,adventureStage=false){
 }
 export function renderKanjiStagePrint(problems,variant,title,name,printId,options={}){
  const mode=options.mode??'student',offset=options.numberOffset??0,grade=options.grade??3;
- const entries=standardPrintRewards({count:problems.length,ancientReward:!!options.blueprint});
- if(options.challengePrint){for(const [i,label] of [[1,'1問60EXP'],[2,'1問30G'],[3,`傷薬×3（${Math.ceil(problems.length*.5)}問以上）`],[4,`秘薬×9 または エーテル×3（${Math.ceil(problems.length*.8)}問以上）`],[5,'たね×3（全問正解）'],[6,'1500G（全問正解）']])entries[i].label=label;entries.push({icon:'🎫',label:`装備10連券×1（${Math.ceil(problems.length*.8)}問以上）`});}
+ const questionLimit=options.adventureStage?16:(Array.isArray(problems)?problems.length:0);
+ const printProblems=Array.isArray(problems)?problems.slice(0,questionLimit):[];
+ const questionCount=printProblems.length;
+ const entries=standardPrintRewards({count:questionCount,ancientReward:!!options.blueprint});
+ if(options.challengePrint){for(const [i,label] of [[1,'1問60EXP'],[2,'1問30G'],[3,`傷薬×3（${Math.ceil(questionCount*.5)}問以上）`],[4,`秘薬×9 または エーテル×3（${Math.ceil(questionCount*.8)}問以上）`],[5,'たね×3（全問正解）'],[6,'1500G（全問正解）']])entries[i].label=label;entries.push({icon:'🎫',label:`装備10連券×1（${Math.ceil(questionCount*.8)}問以上）`});}
  const rewardsHtml=options.rewardsHtml??renderKanjiRewardSummary(entries,!!options.adventureStage);
  const pages=[];
- for(let start=0;start<problems.length;start+=16){
-  const list=problems.slice(start,start+16),columns=Math.ceil(list.length/2),rows=[list.slice(0,columns),list.slice(columns)];
+ for(let start=0;start<questionCount;start+=16){
+  const list=printProblems.slice(start,start+16),columns=Math.ceil(list.length/2),rows=[list.slice(0,columns),list.slice(columns)];
   const question=(p,i)=>{
-   const type=variant==='mix'?(start+i<problems.length/2?'yomi':'kaki'):variant,c=kanjiPrintContext(p),number=start+i+1+offset;
+   const type=variant==='mix'?(start+i<questionCount/2?'yomi':'kaki'):variant,c=kanjiPrintContext(p),number=start+i+1+offset;
    const wordChars=[...p.text],isKanjiChar=char=>/[\p{Script=Han}々]/u.test(char),kanjiCount=wordChars.filter(isKanjiChar).length,lastKanjiIndex=wordChars.reduce((last,char,index)=>isKanjiChar(char)?index:last,-1);
    let suffixEnd=lastKanjiIndex+1;while(suffixEnd<wordChars.length&&/[ぁ-ゖァ-ヺー]/u.test(wordChars[suffixEnd]))suffixEnd++;
    const okurigana=/[\p{Script=Han}々][ぁ-ゖァ-ヺー]/u.test(p.text);
