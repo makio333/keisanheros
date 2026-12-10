@@ -1,0 +1,104 @@
+{
+  "featureRelease": "moon-godslayer-owner-saves-20261208",
+  "testPagesVisible": false,
+  "sourceVersion": "latest-game",
+  "baseSourceVersion": "d505f61",
+  "buildFingerprint": "c969ad132fa21af1",
+  "equipmentBalance": "approved-20261113",
+  "assetBoot": "prestart-delta-v2",
+  "mediaStorage": "indexeddb-bytes-v1",
+  "target": "internal",
+  "project": "ailandgames",
+  "site": "legend-heroes2",
+  "titleRelease": {
+    "version": "26.11.02.3",
+    "releaseNumber": 3,
+    "buildId": "lh-20261102-r3-e7dd34194215",
+    "publishedAtUtc": "2026-11-02T03:33:24Z",
+    "publishedAtJst": "2026/11/02 12:33:24 JST",
+    "hostingReleaseId": "8daba0b3cfcb5299"
+  },
+  "loginRequired": true,
+  "saveMode": "firebase-owner-saves",
+  "cloudSavesEnabled": true,
+  "salesEnabled": false,
+  "migrationImportEnabled": false,
+  "sharedRaidApiEnabled": true,
+  "builtAt": "2026-12-09T04:58:47.781Z",
+  "mpOnlyUpdate": {
+    "id": "skill-mp-fixed-20261208",
+    "baselineVersion": "4152e167a66614ff",
+    "changes": [
+      {
+        "id": "renzoku",
+        "before": 3,
+        "after": 15
+      },
+      {
+        "id": "heal_song",
+        "before": 5,
+        "after": 15
+      },
+      {
+        "id": "honoo",
+        "before": 5,
+        "after": 24
+      },
+      {
+        "id": "inazuma",
+        "before": 7,
+        "after": 33
+      },
+      {
+        "id": "gale",
+        "before": 4,
+        "after": 30
+      },
+      {
+        "id": "renzoku2",
+        "before": 6,
+        "after": 45
+      },
+      {
+        "id": "heal_song2",
+        "before": 9,
+        "after": 27
+      },
+      {
+        "id": "honoo2",
+        "before": 9,
+        "after": 60
+      },
+      {
+        "id": "inazuma2",
+        "before": 11,
+        "after": 81
+      },
+      {
+        "id": "gale2",
+        "before": 8,
+        "after": 69
+      },
+      {
+        "id": "pumpkin_wave",
+        "before": 5,
+        "after": 30
+      }
+    ]
+  },
+  "storageWarningUpdate": {
+    "id": "confirmed-cloud-cache-warning-20261208",
+    "baselineVersion": "0cce1c3d5b76017b",
+    "scope": "confirmed cloud copies only; genuine unsaved progress warnings retained"
+  },
+  "renzokuHitUpdate": {
+    "id": "renzoku-two-three-hits-20261209",
+    "baselineVersion": "37bb0b78b0977b54",
+    "hits": {
+      "renzoku": 2,
+      "renzoku2": 3
+    },
+    "totalPowerAndMpPreserved": true
+  },
+  "printUpdate": "grade-furigana-kanji-16q-20261209"
+}

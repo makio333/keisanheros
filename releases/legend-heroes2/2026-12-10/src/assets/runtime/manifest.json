@@ -1,0 +1,173 @@
+{
+  "version": "original-quality-v3",
+  "images": [
+    {
+      "source": "assets/items/ancient_dual_swords_v1.png",
+      "file": "assets/runtime/5443676a99c6-1d2a25d71f7ff0dd.webp",
+      "bytes": 42668,
+      "originalBytes": 57281,
+      "size": [
+        256,
+        256
+      ],
+      "lossless": true,
+      "pixelVerified": true
+    },
+    {
+      "source": "assets/items/cost_seed_pixel.png",
+      "file": "assets/runtime/b870c40382fd-d6144e97420db3b5.webp",
+      "bytes": 617966,
+      "originalBytes": 815876,
+      "size": [
+        1254,
+        1254
+      ],
+      "lossless": true,
+      "pixelVerified": true
+    },
+    {
+      "source": "assets/items/hipotion.png",
+      "file": "assets/runtime/ccaeadb58dcd-85e7ecab0506b3f8.webp",
+      "bytes": 47352,
+      "originalBytes": 54641,
+      "size": [
+        256,
+        256
+      ],
+      "lossless": true,
+      "pixelVerified": true
+    },
+    {
+      "source": "assets/items/potion.png",
+      "file": "assets/runtime/e357aa9a68e7-0ebb57fae8c09ab7.webp",
+      "bytes": 15964,
+      "originalBytes": 20504,
+      "size": [
+        256,
+        256
+      ],
+      "lossless": true,
+      "pixelVerified": true
+    },
+    {
+      "source": "画像/NPC/npc_baker_sara_transparent_v2.png",
+      "file": "assets/runtime/36d9d6b728a1-128c0210df95eb87.webp",
+      "bytes": 421908,
+      "originalBytes": 561087,
+      "size": [
+        1254,
+        1254
+      ],
+      "lossless": true,
+      "pixelVerified": true
+    },
+    {
+      "source": "画像/NPC/npc_blacksmith_ken_transparent_v2.png",
+      "file": "assets/runtime/73dc7e799eeb-8dddcf6fffedd159.webp",
+      "bytes": 589174,
+      "originalBytes": 811749,
+      "size": [
+        1254,
+        1254
+      ],
+      "lossless": true,
+      "pixelVerified": true
+    },
+    {
+      "source": "画像/NPC/npc_child_nono.png",
+      "file": "assets/runtime/c170350ffe00-6ca6747fbc59574c.webp",
+      "bytes": 492990,
+      "originalBytes": 632713,
+      "size": [
+        1254,
+        1254
+      ],
+      "lossless": true,
+      "pixelVerified": true
+    },
+    {
+      "source": "画像/NPC/npc_farmer_tom_transparent_v2.png",
+      "file": "assets/runtime/8a17d783b2f8-13b5c4e636d29d26.webp",
+      "bytes": 578852,
+      "originalBytes": 743892,
+      "size": [
+        1254,
+        1254
+      ],
+      "lossless": true,
+      "pixelVerified": true
+    },
+    {
+      "source": "画像/NPC/npc_fisherman_dan_transparent_v2.png",
+      "file": "assets/runtime/d4f1fcf5c37c-fc67a39dc5894dcc.webp",
+      "bytes": 599236,
+      "originalBytes": 785368,
+      "size": [
+        1254,
+        1254
+      ],
+      "lossless": true,
+      "pixelVerified": true
+    },
+    {
+      "source": "画像/NPC/npc_librarian_fumi.png",
+      "file": "assets/runtime/47c57185b7b7-94661c8eef94f5d0.webp",
+      "bytes": 429670,
+      "originalBytes": 580464,
+      "size": [
+        1254,
+        1254
+      ],
+      "lossless": true,
+      "pixelVerified": true
+    },
+    {
+      "source": "画像/NPC/npc_merchant_lina_transparent_v2.png",
+      "file": "assets/runtime/1c332784cc67-b7e116882227b932.webp",
+      "bytes": 492268,
+      "originalBytes": 618728,
+      "size": [
+        1254,
+        1254
+      ],
+      "lossless": true,
+      "pixelVerified": true
+    },
+    {
+      "source": "画像/NPC/npc_postman_reto.png",
+      "file": "assets/runtime/e8f0496471a2-07d0a3032d90b598.webp",
+      "bytes": 512050,
+      "originalBytes": 657151,
+      "size": [
+        1254,
+        1254
+      ],
+      "lossless": true,
+      "pixelVerified": true
+    },
+    {
+      "source": "画像/NPC/npc_watch_mina.png",
+      "file": "assets/runtime/b688a0927092-71e141f034e3aa54.webp",
+      "bytes": 478890,
+      "originalBytes": 624566,
+      "size": [
+        1254,
+        1254
+      ],
+      "lossless": true,
+      "pixelVerified": true
+    },
+    {
+      "source": "画像/NPC/npc_wiseman_gondo_transparent_v2.png",
+      "file": "assets/runtime/a0457b605492-62b62e22e294e40e.webp",
+      "bytes": 769654,
+      "originalBytes": 962621,
+      "size": [
+        1254,
+        1254
+      ],
+      "lossless": true,
+      "pixelVerified": true
+    }
+  ]
+}

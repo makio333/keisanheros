@@ -1,0 +1,48 @@
+{
+  "version": "projects/ailandgames/sites/legend-heroes2/versions/f07ef2e28a43ea00",
+  "release": "projects/255137807181/sites/legend-heroes2/channels/live/releases/1796876866831000",
+  "time": "2026-12-10T04:27:46.831Z",
+  "files": 670,
+  "baseVersion": "projects/ailandgames/sites/legend-heroes2/versions/f7f74e052b5c9c7f",
+  "buildFingerprint": "c624584b84e60d6f",
+  "printSourceCommit": "5f25df50d976b4c37a73fa01b72f6f72cc8f26f8",
+  "preservedBaselineFiles": 661,
+  "outputs": [
+    {
+      "path": "/assets/print-update-6ed76dbc9f675353.js",
+      "sha256": "6ed76dbc9f6753536e3df420296c389bafba30995c0ce6cfe288b8b936239614"
+    },
+    {
+      "path": "/assets/firebase_game_client-933977387ab9846f.js",
+      "sha256": "933977387ab9846f5d6874eaec41bbc673826ab35f7c63eb0c2c03f1ec319b50"
+    },
+    {
+      "path": "/assets/title-sky-CkBtX-Hr.webp",
+      "sha256": "e4229e2d7fd8547cf82df4d1d6c0524c0a8d4d4903807bf874770d6c3dc239a7"
+    },
+    {
+      "path": "/assets/title-foreground-J6SzcY1H.webp",
+      "sha256": "75c1fd9665733e648d50cc6125b5eb36fdc66a4643bb820a4232035f691e3322"
+    },
+    {
+      "path": "/assets/firebase_game_client-CfWhbDXU.css",
+      "sha256": "59d49504c5ee2ec985f3e7581c147686dba50d73f82d4b1121299baefe045ec0"
+    },
+    {
+      "path": "/assets/game-print-f5195d7ca36ba432.js",
+      "sha256": "f5195d7ca36ba432b8af5e06cd5b3725ded9cae9203e66a7b06ba6f9f9da150f"
+    },
+    {
+      "path": "/assets/index-login-print-c5547f31119ac63a.js",
+      "sha256": "c5547f31119ac63a43ea437f31bc11a33b099f90471eee65aebc96430568f612"
+    },
+    {
+      "path": "/index.html",
+      "sha256": "63574f3c093a52edb62635746011e6242818d07aeab3e234994329bf8798b58d"
+    },
+    {
+      "path": "/release-target.json",
+      "sha256": "23209c21c1b69cb43e52a976a570d96ae85b54d3327aa8bff800c171191dbd32"
+    }
+  ]
+}

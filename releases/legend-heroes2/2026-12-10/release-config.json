@@ -1,0 +1,62 @@
+{
+  "baselineVersion": "projects/ailandgames/sites/legend-heroes2/versions/f7f74e052b5c9c7f",
+  "config": {
+    "headers": [
+      {
+        "headers": {
+          "Cache-Control": "no-cache, no-store, must-revalidate"
+        },
+        "glob": "/"
+      },
+      {
+        "headers": {
+          "Cache-Control": "no-cache, no-store, must-revalidate"
+        },
+        "glob": "index.html"
+      },
+      {
+        "headers": {
+          "Cache-Control": "no-cache, no-store, must-revalidate"
+        },
+        "glob": "sw.js"
+      },
+      {
+        "headers": {
+          "Cache-Control": "public,max-age=3600"
+        },
+        "glob": "assets/**"
+      }
+    ],
+    "rewrites": [
+      {
+        "glob": "/api/raid-game",
+        "run": {
+          "serviceId": "legend-heroes-internal-raid",
+          "region": "asia-northeast1"
+        }
+      }
+    ]
+  },
+  "baseFingerprint": "c969ad132fa21af1",
+  "printSourceCommit": "5f25df50d976b4c37a73fa01b72f6f72cc8f26f8",
+  "builtAt": "2026-12-10T04:24:59+00:00",
+  "original": {
+    "game": "game-print-2eacd7a330b7956c.js",
+    "entry": "index-print-3bc6f0faab304d7a.js",
+    "printModule": "print-update-50536b2954260725.js",
+    "login": "firebase_game_client-DV1jF1G2.js",
+    "loginCss": "firebase_game_client-qWudgPEO.css"
+  },
+  "buildFlags": {
+    "VITE_FIREBASE_AUTH_DOMAIN": "legend-heroes2.web.app",
+    "VITE_GAME_LINE_AND_EMAIL": "1",
+    "VITE_LINE_OIDC_ENABLED": "1",
+    "VITE_MIGRATION_IMPORT_ENABLED": "0",
+    "VITE_FIREBASE_GAME": "1",
+    "VITE_PRODUCT_NO_SALES": "1",
+    "VITE_FIREBASE_SALES": "0",
+    "VITE_ACCOUNT_BACKEND": "0",
+    "VITE_ACCOUNT_MOCK": "0",
+    "VITE_STRIPE_CHECKOUT": "0"
+  }
+}
